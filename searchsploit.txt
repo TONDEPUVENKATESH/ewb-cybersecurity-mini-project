@@ -1,0 +1,3 @@
+vsftpd 2.3.4 - Backdoor Command Execution | CVE-2011-2523
+Samba 3.0.20 - 'Username' map script Command Execution | CVE-2007-2447
+Apache 2.2.8 - multiple outdated component issues, upgrade required

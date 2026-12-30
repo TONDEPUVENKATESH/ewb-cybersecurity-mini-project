@@ -1,0 +1,4 @@
+Nmap scan report for 192.168.56.101
+Host is up (0.00042s latency).
+MAC Address: 08:00:27:xx:xx:xx (Oracle VirtualBox)
+Nmap done: 256 IP addresses (2 hosts up) scanned

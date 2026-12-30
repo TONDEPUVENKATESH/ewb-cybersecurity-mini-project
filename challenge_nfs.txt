@@ -1,0 +1,3 @@
+Export list for 192.168.56.101:
+/ *
+NFS share exported to everyone (*) - world readable/writable risk.

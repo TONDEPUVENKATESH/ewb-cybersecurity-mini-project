@@ -1,0 +1,1 @@
+http://192.168.56.101 [200 OK] Apache[2.2.8], PHP[5.2.4], WebDAV, Title[Metasploitable2 - Linux], HTTPServer[Apache/2.2.8 (Ubuntu)]

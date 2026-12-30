@@ -1,0 +1,4 @@
+445/tcp open microsoft-ds
+| smb-os-discovery:
+|   OS: Unix (Samba 3.0.20-Debian)
+|_  Computer name: metasploitable

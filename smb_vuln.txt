@@ -1,0 +1,4 @@
+139/tcp open netbios-ssn
+445/tcp open microsoft-ds
+Host script results: No SMB vulnerabilities reported by smb-vuln* scripts.
+Note: False negative - Samba 3.0.20 is affected by CVE-2007-2447.

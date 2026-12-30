@@ -1,0 +1,2 @@
+23/tcp open telnet Linux telnetd
+Traffic is cleartext - usernames, passwords and commands can be sniffed.
